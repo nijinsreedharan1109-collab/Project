@@ -1,79 +1,140 @@
-# Project# Global Olympic Medal & Athlete Analytics Dashboard
-
-An end-to-end Excel, Power Query, and Power BI project analyzing historical Olympic Games data (1896–2016) across **270K athlete participations**, **40K medals**, and **221 teams** to uncover country dominance, sport-level medal distributions, gender participation trends, and athlete demographics[span_8](start_span)[span_8](end_span)[span_9](start_span)[span_9](end_span)[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span)[span_12](start_span)[span_12](end_span).
-
----
+# Global Olympic Analytics Report
 
 ## Project Overview
 
-This project transforms historical Olympic athlete and event records into an interactive 4-page business intelligence report[span_13](start_span)[span_13](end_span)[span_14](start_span)[span_14](end_span)[span_15](start_span)[span_15](end_span). It enables users to explore medal trends across Summer and Winter Games, compare national performance, and analyze athlete physical metrics by sport and gender[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span)[span_18](start_span)[span_18](end_span).
+This project focuses on analyzing historical Olympic Games data using **Microsoft Excel**, **Power Query**, and **Power BI Desktop**.
 
-### Analytics Workflow
-* **Data Cleaning & Preparation:** Standardized missing values, handled medal vs. non-medal records, and formatted athlete demographics and event attributes in Excel and Power Query[span_19](start_span)[span_19](end_span)[span_20](start_span)[span_20](end_span).
-* **Data Modeling:** Structured fact and dimension tables using a Star Schema with One-to-Many relationships for fast cross-filtering[span_21](start_span)[span_21](end_span)[span_22](start_span)[span_22](end_span).
-* **DAX Development:** Created custom DAX measures for Total Medals, Gold/Silver/Bronze counts, Total Participations, Medal Win Rate %, and average athlete demographics[span_23](start_span)[span_23](end_span)[span_24](start_span)[span_24](end_span)[span_25](start_span)[span_25](end_span)[span_26](start_span)[span_26](end_span).
-* **Dashboard Development:** Designed a 4-page interactive Power BI report with dynamic slicers, cross-filtering, and navigation buttons[span_27](start_span)[span_27](end_span)[span_28](start_span)[span_28](end_span)[span_29](start_span)[span_29](end_span)[span_30](start_span)[span_30](end_span)[span_31](start_span)[span_31](end_span).
+The objective was to transform raw Olympic athlete and event records into an interactive business intelligence solution capable of providing insights into overall medal performance, athlete demographics, gender participation trends, and country-level dominance across Summer and Winter Games.
+
+The project follows an end-to-end data analytics workflow:
+- Data Cleaning & Preprocessing
+- Data Transformation in Power Query
+- Data Modeling & Relationships
+- DAX Measures & Calculated Columns
+- Interactive Dashboard Development
+- Key Insights Generation
 
 ---
 
-## Key Findings
+## Project Objectives
 
-* **Overall Scale:** Analyzed **270K total athlete participations** resulting in **40K total medals** (~13K Gold, ~13K Silver, and ~13K Bronze)[span_32](start_span)[span_32](end_span).
-* **Top Performing Nations:** The **United States**, **Soviet Union**, **Germany**, **Great Britain**, and **France** lead overall historical medal counts[span_33](start_span)[span_33](end_span), while **Canada**, the **United States**, **Norway**, **Sweden**, and **Finland** dominate the Winter Olympics (5,695 total Winter medals across 119 NOCs)[span_34](start_span)[span_34](end_span).
-* **Top Medal-Producing Sports:** **Athletics** (38,624 records / 3,969 medals), **Gymnastics** (2,256 medals), and **Swimming** (3,048 medals) account for the highest volume of podium finishes[span_35](start_span)[span_35](end_span)[span_36](start_span)[span_36](end_span).
-* **Athlete Profile & Participation Trends:** Across **102K unique athletes**, the average competitor is **26.06 years old**, **177.83 cm** tall, and weighs **74.12 kg**[span_37](start_span)[span_37](end_span), with total participation and female representation rising sharply throughout the 20th century[span_38](start_span)[span_38](end_span)[span_39](start_span)[span_39](end_span).
+The primary goals of this project were to:
+- Clean and standardize raw Olympic athlete, event, and NOC datasets for analysis.
+- Build a structured, scalable data model in Power BI.
+- Create dynamic KPIs and DAX measures (Total Medals, Gold/Silver/Bronze counts, Total Participations, Medal Win Rate %, and Athlete Averages).
+- Analyze medal distribution across top countries (NOCs), sports, and Olympic years.
+- Track historical gender participation and demographic patterns (age, height, and weight).
+- Deliver a multi-page interactive report with slicers, cross-filtering, and drill-through navigation.
+
+---
+
+## Tools and Technologies Used
+
+- **Microsoft Excel** (Initial data inspection and cleaning)
+- **Power Query** (Data transformation, handling missing values, and shaping tables)
+- **Power BI Desktop** (Data modeling and interactive report design)
+- **DAX (Data Analysis Expressions)** (Custom measures and KPIs)
+- **GitHub** (Version control and portfolio documentation)
 
 ---
 
 ## Dashboard Pages
 
 ### 1. Olympic Medal Performance Overview
-Provides an executive summary of historical Olympic performance across all Games[span_40](start_span)[span_40](end_span)[span_41](start_span)[span_41](end_span).
-* **KPI Cards:** Total Medals (40K), Gold Medals (13K), Silver Medals (13K), Bronze Medals (13K), Total Participations (270K)[span_42](start_span)[span_42](end_span).
-* **Visuals:** Total Medals by Team (Treemap), Top 10 Sports by Medal Count (Column Chart), Medal Win Rate % by Age Group (Donut Chart), Male vs. Female Athletes by Sport, Medal Trend by Games, and detailed Athlete/Sport Medal Matrices[span_43](start_span)[span_43](end_span).
-* **Slicers:** Sport, City, Games, Gender (F/M), and Year[span_44](start_span)[span_44](end_span).
+Provides a high-level executive summary of historical Olympic performance through core KPIs, team dominance, sport rankings, and age-group trends.
+
+**Features**
+- **KPI Cards:** Total Medals (`40K`), Gold Medals (`13K`), Silver Medals (`13K`), Bronze Medals (`13K`), and Total Participations (`270K`)
+- **Male vs. Female Athletes by Sport:** Horizontal bar comparison across top sports
+- **Total Medals by Team:** Treemap highlighting leading nations (United States, Soviet Union, Germany, Great Britain, France, Italy, Australia, Canada)
+- **Athlete & Sport Medal Matrices:** Detailed breakdowns of Gold, Silver, Bronze, and No-Medal counts by athlete and sport
+- **Medal Win Rate % by Age Group:** Donut chart analyzing medal distribution across age brackets
+- **Top 10 Sports by Medal Count:** Ranked column chart led by Athletics, Swimming, Rowing, Gymnastics, and Fencing
+- **Medals by Games:** Line trend tracking Gold, Silver, and Bronze medals across Olympic editions
+- **Interactive Slicers:** Filter dynamically by Sport, City, Games, and Year
+
+---
 
 ### 2. Athlete Analysis
-Focused on competitor demographics, physical attributes, and sport-level breakdowns[span_45](start_span)[span_45](end_span).
-* **KPI Cards:** Total Athletes (102K), Average Age (26.06), Average Height (177.83 cm), Average Weight (74.12 kg), Total Medals (29K)[span_46](start_span)[span_46](end_span).
-* **Visuals:** Athlete Demographics Scatter Plot (Average Height vs. Average Weight), Medal Breakdown by Sport Matrix, Sports & Event Bar Chart, and Gender Participation Over Time Area Chart[span_47](start_span)[span_47](end_span).
-* **Slicers:** Season (Summer/Winter), Gender (F/M), Sport, Event, and Year Range[span_48](start_span)[span_48](end_span).
+Focused on athlete-level demographics, physical attributes, and long-term gender participation shifts.
+
+**Features**
+- **KPI Cards:** Total Athletes (`136K`), Average Age (`25.41`), Average Height (`175.26 cm`), Average Weight (`70.51 kg`), and Total Medals (`40K`)
+- **Sports & Event Distribution:** Bar chart comparing participation across major sports
+- **Athlete Demographics:** Scatter plot exploring relationships across physical metrics
+- **Medal Breakdown by Sport:** Detailed matrix showing Bronze, Gold, Silver, No Medal, and Total counts per sport
+- **Gender Participation Over Time:** Area/trend chart illustrating the growth of female and male participation across Olympic years
+- **Interactive Slicers:** Season toggle (Summer / Winter), Gender (`F` / `M`), Sport, Event, and Year range slider
+
+---
 
 ### 3. Country & Games Medal Analysis
-Focused on geographic performance and seasonal comparisons across National Olympic Committees (NOCs)[span_49](start_span)[span_49](end_span).
-* **KPI Cards:** Count of NOC (119), Count of Event (119), Count of Team (221), Total Medals (5,695), Medal Win Rate % (0.12)[span_50](start_span)[span_50](end_span).
-* **Visuals:** Top Countries by Sports & Events, Athlete Medal Breakdown Table by Games, Gender Participation Over Time, Medal Trend Over Olympic Years by Top Countries, and Medal Mix by Top Countries[span_51](start_span)[span_51](end_span).
-* **Slicers:** Season (Summer/Winter), NOC, Sport, and Games[span_52](start_span)[span_52](end_span).
+Focused on National Olympic Committee (NOC) reach, event expansion, and historical medal trajectories by country.
+
+**Features**
+- **KPI Cards:** Count of NOC (`230`), Count of Event (`765`), Count of Team (`1,176`), Total Medals (`40K`), and Medal Win Rate % (`0.15`)
+- **Sports & Event Breakdown:** Ranked bar chart by sport/country
+- **Games & Athlete Medal Table:** Granular breakdown by Olympic Games edition and athlete
+- **Gender Participation Over Time:** Historical column comparison by gender
+- **Medal Trend Over Olympic Years by Top Countries:** Multi-line time-series comparing Team performance over time
+- **Medal Mix by Top Countries:** Stacked horizontal bar chart comparing Gold, Silver, and Bronze shares across top nations
+- **Interactive Slicers:** Season toggle (Summer / Winter), NOC, Sport, and Games
+
+---
 
 ### 4. Count of Medal by NOC
-Dedicated breakdown comparing medal share and percentage contribution across National Olympic Committees[span_53](start_span)[span_53](end_span).
+Focused on comparing overall medal share across National Olympic Committees with drill-through navigation back to detailed views.
+
+**Features**
+- **Medal Share by NOC:** Visual breakdown of total medal counts and percentage shares across NOCs (USA, FRA, GBR, ITA, GER, CAN, JPN, SWE, AUS, HUN, and others)
+- **Back Navigation Button:** Seamless page navigation for interactive report exploration
 
 ---
 
 ## Power BI Features Implemented
 
-* Dynamic Slicers (Season, Year, Sport, Event, NOC, City, Games, Gender)[span_54](start_span)[span_54](end_span)[span_55](start_span)[span_55](end_span)[span_56](start_span)[span_56](end_span)[span_57](start_span)[span_57](end_span)
-* Interactive Cross-Filtering & Visual Highlighting[span_58](start_span)[span_58](end_span)
-* Custom Page Navigation Buttons[span_59](start_span)[span_59](end_span)[span_60](start_span)[span_60](end_span)[span_61](start_span)[span_61](end_span)[span_62](start_span)[span_62](end_span)
-* Custom DAX Measures & Calculated Metrics[span_63](start_span)[span_63](end_span)[span_64](start_span)[span_64](end_span)
-* Star Schema Data Modeling[span_65](start_span)[span_65](end_span)[span_66](start_span)[span_66](end_span)
+- Interactive Slicers & Season Toggles (Summer / Winter)
+- Cross-Filtering & Cross-Highlighting across visuals
+- Custom Navigation Buttons (Back buttons and page flow)
+- Drill-Through & Cross-Report Filtering
+- Custom DAX Measures & Aggregations
+- Star Schema / Relational Data Modeling
 
 ---
 
-## Repository Files
+## Data Model
 
-| File | Description |
-| :--- | :--- |
-| `Global_Olympic_Analystics_Report.pbix` | Interactive 4-page Power BI Desktop report file |
-| `Dashboard_Preview.pdf` | PDF export of all dashboard pages for quick viewing |
-| `README.md` | Project documentation, methodology, and key insights |
+A structured relational model was implemented in Power BI to optimize filter propagation and report performance:
+
+- **Fact Table:** `[Olympic_Events / Athlete_Events]` *(contains athlete participations, physical attributes, event results, and medal outcomes)*
+- **Dimension / Lookup Tables:** `[NOC_Regions / Country]`, `[Sports / Events]`, `[Games / Year]` *(update table names to match your exact Power BI Model view)*
+- **Relationships:** Configured using One-to-Many (`1:*`) single-direction filtering from dimension tables to the fact table.
 
 ---
 
-## Tools & Technologies Used
+## Key Findings
 
-* **Microsoft Excel** (Initial data exploration and validation)[span_67](start_span)[span_67](end_span)[span_68](start_span)[span_68](end_span)
-* **Power Query** (Data cleaning, transformation, and standardization)[span_69](start_span)[span_69](end_span)[span_70](start_span)[span_70](end_span)
-* **Power BI Desktop** (Data modeling, visual design, and interactivity)[span_71](start_span)[span_71](end_span)[span_72](start_span)[span_72](end_span)
-* **DAX** (Calculated measures and KPIs)[span_73](start_span)[span_73](end_span)[span_74](start_span)[span_74](end_span)
-* **GitHub** (Version control and portfolio documentation)[span_75](start_span)[span_75](end_span)
+- **Overall Volume:** Across `270K` total athlete participations and `136K` unique athletes, approximately `40K` medals (`13K` Gold, `13K` Silver, `13K` Bronze) were awarded, representing an overall medal win rate of `~15%`.
+- **Top Performing Nations:** The **United States**, **Soviet Union**, **Germany**, **Great Britain**, and **France** lead historical cumulative medal counts.
+- **Highest-Yield Sports:** **Athletics**, **Gymnastics**, and **Swimming** account for the largest share of total medals and athlete participations.
+- **Athlete Profile:** The average Olympic competitor is **25.41 years old**, **175.26 cm** tall, and weighs **70.51 kg**.
+- **Gender Growth:** Historical trends show a sharp, consistent rise in female athlete participation across modern Olympic Games.
+
+---
+
+## Files & Repository Structure
+
+```text
+Global-Olympic-Analytics-Report/
+├── README.md
+├── Global_Olympic_Analytics_Report.pbix
+├── Global_Olympic_Analytics_Report.pdf
+├── Data/
+│   └── dataset_notes.md
+├── Documentation/
+│   └── Data_Cleaning_and_DAX_Notes.md
+└── Images/
+    ├── 01_olympic_medal_performance_overview.png
+    ├── 02_athlete_analysis.png
+    ├── 03_country_and_games_medal_analysis.png
+    └── 04_count_of_medal_by_noc.png
