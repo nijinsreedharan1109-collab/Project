@@ -122,8 +122,3 @@ A structured relational model was implemented in Power BI to optimize filter pro
 
 ---
 
-
-    ├── 01_olympic_medal_performance_overview.png
-    ├── 02_athlete_analysis.png
-    ├── 03_country_and_games_medal_analysis.png
-    └── 04_count_of_medal_by_noc.png
