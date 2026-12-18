@@ -122,18 +122,7 @@ A structured relational model was implemented in Power BI to optimize filter pro
 
 ---
 
-## Files & Repository Structure
 
-```text
-Global-Olympic-Analytics-Report/
-├── README.md
-├── Global_Olympic_Analytics_Report.pbix
-├── Global_Olympic_Analytics_Report.pdf
-├── Data/
-│   └── dataset_notes.md
-├── Documentation/
-│   └── Data_Cleaning_and_DAX_Notes.md
-└── Images/
     ├── 01_olympic_medal_performance_overview.png
     ├── 02_athlete_analysis.png
     ├── 03_country_and_games_medal_analysis.png
